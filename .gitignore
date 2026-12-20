@@ -1,0 +1,19 @@
+# Node.js dependencies
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Temporary Word files
+~$*
